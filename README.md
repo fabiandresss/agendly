@@ -1,29 +1,21 @@
-
-raw
-Readme · MD
 <div align="center">
-<br/>
-```
- █████╗  ██████╗ ███████╗███╗   ██╗██████╗ ██╗  ██╗   ██╗
-██╔══██╗██╔════╝ ██╔════╝████╗  ██║██╔══██╗██║  ╚██╗ ██╔╝
-███████║██║  ███╗█████╗  ██╔██╗ ██║██║  ██║██║   ╚████╔╝ 
-██╔══██║██║   ██║██╔══╝  ██║╚██╗██║██║  ██║██║    ╚██╔╝  
-██║  ██║╚██████╔╝███████╗██║ ╚████║██████╔╝███████╗██║   
-╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═════╝ ╚══════╝╚═╝   
-```
- 
+
+# AGENDLY
+
 **Plataforma SaaS de agendamiento online para negocios de servicios**
- 
+
 *Automatiza tus reservas. Elimina el caos. Crece con datos.*
- 
+
 <br/>
-[![Node.js](https://img.shields.io/badge/Node.js-20_LTS-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
-[![Express](https://img.shields.io/badge/Express-4.x-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
-[![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com)
-[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![License](https://img.shields.io/badge/License-MIT-4f46e5?style=flat-square)](LICENSE)
- 
+
+![Node.js](https://img.shields.io/badge/Node.js-20_LTS-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4.x-000000?style=flat-square&logo=express&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-4f46e5?style=flat-square)
+
 <br/>
+
 </div>
 ---
  
